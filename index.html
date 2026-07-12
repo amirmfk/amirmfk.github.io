@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amirhossein | Interactive Terminal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <canvas id="spaceCanvas" aria-hidden="true"></canvas>
+  <canvas id="matrixCanvas" aria-hidden="true"></canvas>
+
+  <div class="page-shell">
+    <section class="hero">
+      <div class="skill-cloud" id="skillCloud">
+        <div class="skill-balloon" data-x="-280" data-y="0">
+          <span class="balloon-icon">.NET</span>
+          <span class="balloon-label">Backend</span>
+        </div>
+        <div class="skill-balloon" data-x="-170" data-y="-36">
+          <span class="balloon-icon">Docker</span>
+          <span class="balloon-label">DevOps</span>
+        </div>
+        <div class="skill-balloon" data-x="-45" data-y="-60">
+          <span class="balloon-icon">K8s</span>
+          <span class="balloon-label">Kubernetes</span>
+        </div>
+        <div class="skill-balloon" data-x="95" data-y="-54">
+          <span class="balloon-icon">API</span>
+          <span class="balloon-label">Development</span>
+        </div>
+        <div class="skill-balloon" data-x="215" data-y="-18">
+          <span class="balloon-icon">DB</span>
+          <span class="balloon-label">Database Design</span>
+        </div>
+        <div class="skill-balloon" data-x="320" data-y="22">
+          <span class="balloon-icon">Cloud</span>
+          <span class="balloon-label">Cloud Native</span>
+        </div>
+        <div class="skill-balloon" data-x="75" data-y="30">
+          <span class="balloon-icon">CA</span>
+          <span class="balloon-label">Clean Architecture</span>
+        </div>
+
+        <svg class="balloon-links" id="balloonLinks" viewBox="0 0 1600 520" preserveAspectRatio="none" aria-hidden="true"></svg>
+      </div>
+
+      <div class="terminal-wrapper">
+        <article class="terminal" id="terminalCard">
+          <div class="terminal-glow" id="terminalGlow" aria-hidden="true"></div>
+          <div class="terminal-crt" aria-hidden="true"></div>
+
+          <header class="terminal-header">
+            <div class="traffic-lights" aria-hidden="true">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <div class="terminal-title">amir@portfolio:~</div>
+            <div class="terminal-clock" id="terminalClock">00:00:00</div>
+          </header>
+
+          <div class="terminal-body">
+            <div class="terminal-main">
+              <div class="ascii" aria-hidden="true">
+<pre>
+  █████╗ ███╗   ███╗██╗██████╗ ██╗  ██╗ ██████╗ ███████╗███████╗██╗███╗   ██╗
+ ██╔══██╗████╗ ████║██║██╔══██╗██║  ██║██╔═══██╗██╔════╝██╔════╝██║████╗  ██║
+ ███████║██╔████╔██║██║██████╔╝███████║██║   ██║███████╗███████╗██║██╔██╗ ██║
+ ██╔══██║██║╚██╔╝██║██║██╔══██╗██╔══██║██║   ██║╚════██║╚════██║██║██║╚██╗██║
+ ██║  ██║██║ ╚═╝ ██║██║██║  ██║██║  ██║╚██████╔╝███████║███████║██║██║ ╚████║
+ ╚═╝  ╚═╝╚═╝     ╚═╝╚═╝╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚══════╝╚═╝╚═╝  ╚═══╝
+</pre>
+              </div>
+
+              <div class="terminal-output" id="terminalOutput"></div>
+
+              <form class="terminal-input-row" id="terminalForm" autocomplete="off">
+                <label class="prompt" for="terminalInput">amir@portfolio:~$</label>
+                <input
+                  id="terminalInput"
+                  class="terminal-input"
+                  type="text"
+                  spellcheck="false"
+                  autocapitalize="off"
+                  autocomplete="off"
+                  autofocus
+                />
+              </form>
+            </div>
+
+            <aside class="system-panel">
+              <div class="panel-block">
+                <div class="panel-title">SYSTEM INFO</div>
+                <ul class="panel-list">
+                  <li><span>Name</span><strong>Amirhossein</strong></li>
+                  <li><span>Role</span><strong>Backend Developer</strong></li>
+                  <li><span>Focus</span><strong>.NET | DevOps | Cloud</strong></li>
+                  <li><span>Stack</span><strong>Docker, K8s, SQL, APIs</strong></li>
+                  <li><span>Status</span><strong>Available for impact</strong></li>
+                  <li><span>Mode</span><strong>Engineering Grade</strong></li>
+                </ul>
+              </div>
+
+              <div class="panel-block">
+                <div class="panel-title">QUICK COMMANDS</div>
+                <div class="quick-tags">
+                  <button type="button" data-command="about">about</button>
+                  <button type="button" data-command="stack">stack</button>
+                  <button type="button" data-command="projects">projects</button>
+                  <button type="button" data-command="devops">devops</button>
+                  <button type="button" data-command="contact">contact</button>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </article>
+      </div>
+    </section>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
